@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Food fetch</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="bg-blue-100">
+    <div class="flex flex-col gap-[5%] h-lvh w-lvw items-center p-[10%]">
+        <div class="">
+            <h1 class="text-4xl text-center text-blue-600">Get food lists based on Country</h1>
+        </div>
+        <div class=" flex flex-col items-center gap-[10px] sm:gap-[10%] sm:flex-row">
+            <input type="text" class="input  h-[60px] w-[220px] pl-[10px] text-left border-2 border-blue-400 rounded-xl"
+                placeholder="Enter a Country name" />
+            <button class="btn bg-blue-600 h-[60px] w-[120px] rounded-xl text-white">
+                Search
+            </button>
+        </div>
+        <div class="container"></div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
